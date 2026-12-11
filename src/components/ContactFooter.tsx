@@ -173,7 +173,7 @@ export function ContactFooter() {
                 </p>
               </div>
 
-              <div className="mt-6 grid grid-cols-2 gap-3.5 sm:gap-4 lg:grid-cols-3">
+              <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
                 {SOCIAL_PROFILES.map((profile) => {
                   const isGold = profile.accent === 'gold';
                   return (
@@ -182,14 +182,14 @@ export function ContactFooter() {
                       href={profile.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`group flex min-h-[84px] items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#11131D]/85 p-4 backdrop-blur-md transition-all duration-150 hover:-translate-y-0.5 sm:gap-4 sm:p-5 focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                      className={`group flex min-h-[78px] items-center justify-between gap-2.5 rounded-2xl border border-white/[0.08] bg-[#11131D]/85 p-3.5 backdrop-blur-md transition-all duration-150 hover:-translate-y-0.5 sm:min-h-[84px] sm:gap-4 sm:p-5 focus-visible:outline-2 focus-visible:outline-offset-2 ${
                         isGold
                           ? 'hover:border-[#F5C451]/50 hover:bg-[#151826] hover:shadow-[0_0_28px_rgba(245,196,81,0.14)] focus-visible:outline-[#F5C451]'
                           : 'hover:border-[#00A8FF]/50 hover:bg-[#151826] hover:shadow-[0_0_28px_rgba(0,168,255,0.14)] focus-visible:outline-[#00A8FF]'
                       }`}
                     >
-                      <div className="flex min-w-0 items-center gap-3 sm:gap-3.5">
-                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.1] bg-[#0B0D14] p-2 sm:h-12 sm:w-12">
+                      <div className="flex min-w-0 items-center gap-2.5 sm:gap-3.5">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/[0.1] bg-[#0B0D14] p-1.5 sm:h-12 sm:w-12 sm:p-2">
                           <ResilientImage
                             src={profile.logo}
                             alt={`${profile.name} logo`}
@@ -199,7 +199,7 @@ export function ContactFooter() {
                         </span>
                         <div className="min-w-0">
                           <p
-                            className={`truncate font-display text-sm font-semibold text-white transition-colors sm:text-base ${
+                            className={`truncate font-display text-[13px] font-semibold text-white transition-colors sm:text-base ${
                               isGold
                                 ? 'group-hover:text-[#F5C451]'
                                 : 'group-hover:text-[#00A8FF]'
@@ -207,14 +207,14 @@ export function ContactFooter() {
                           >
                             {profile.name}
                           </p>
-                          <p className="truncate text-xs text-[#9CA3B8] sm:text-sm">
+                          <p className="truncate text-[11px] text-[#9CA3B8] sm:text-sm">
                             {profile.subtitle}
                           </p>
                         </div>
                       </div>
 
                       <ArrowUpRight
-                        className={`h-4 w-4 shrink-0 text-[#7D859B] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-5 sm:w-5 ${
+                        className={`h-3.5 w-3.5 shrink-0 text-[#7D859B] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-5 sm:w-5 ${
                           isGold
                             ? 'group-hover:text-[#F5C451]'
                             : 'group-hover:text-[#00A8FF]'

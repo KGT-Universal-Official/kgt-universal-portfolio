@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AboutSection } from './components/AboutSection';
+import { CommissionsSection } from './components/CommissionsSection';
 import { ContactFooter } from './components/ContactFooter';
 import { HeroSection } from './components/HeroSection';
 import { LightboxModal, type LightboxItem } from './components/LightboxModal';
@@ -27,6 +28,7 @@ export default function App() {
         <AboutSection onOpenLightbox={setLightboxItem} />
         <ProjectsSection onOpenLightbox={setLightboxItem} />
         <VisionSection />
+        <CommissionsSection />
         <ContactFooter />
       </main>
 

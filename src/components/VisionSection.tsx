@@ -34,7 +34,7 @@ export function VisionSection() {
             const isMiddle = idx === 1;
             return (
               <Reveal key={item.index} delay={idx * 0.08} y={20} className="flex">
-                <article className="flex w-full flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#11131D]/85 p-7 transition-colors duration-200 hover:border-white/[0.18]">
+                <article className="flex w-full flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#11131D]/85 p-7 transition-all duration-200 hover:-translate-y-0.5 hover:border-white/[0.16] hover:bg-[#141724]/90">
                   <div>
                     <div className="flex items-center justify-between gap-4">
                       <span className="font-mono text-xs font-semibold text-[#7D859B] tabular-nums">

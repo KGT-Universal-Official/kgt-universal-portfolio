@@ -40,12 +40,12 @@ const withBase = (assetPath: string): string => {
 };
 
 export const PORTFOLIO_ASSETS = {
-  logo: withBase('assets/aistudio/KGT_Universal_be4dadc7.png'),
-  portrait: withBase('assets/aistudio/d149c233-28e7-4ba8-a5e4-0911a6a123a9_56d4a750.png'),
-  hubDarkBanner: withBase('assets/aistudio/d4331b87-1e59-42f6-b040-776695b74e7f_70723f22.png'),
-  hubIslandsBanner: withBase('assets/aistudio/Webimage_53da1491.png'),
-  dogeBanner: withBase('assets/aistudio/doge-banner_b280bc52.png'),
-  gmailLogo: withBase('assets/aistudio/gmail-logo_6633d632.png'),
+  logo: withBase('assets/KGTstudio/KGT_Universal_be4dadc7.png'),
+  portrait: withBase('assets/KGTstudio/d149c233-28e7-4ba8-a5e4-0911a6a123a9_56d4a750.png'),
+  hubDarkBanner: withBase('assets/KGTstudio/d4331b87-1e59-42f6-b040-776695b74e7f_70723f22.png'),
+  hubIslandsBanner: withBase('assets/KGTstudio/Webimage_53da1491.png'),
+  dogeBanner: withBase('assets/KGTstudio/doge-banner_b280bc52.png'),
+  gmailLogo: withBase('assets/KGTstudio/gmail-logo_6633d632.png'),
 } as const;
 
 export const SOCIAL_PROFILES: SocialProfile[] = [
@@ -54,7 +54,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     name: 'X (Twitter)',
     subtitle: 'Announcements',
     href: 'https://x.com/KGT_Universal',
-    logo: withBase('assets/aistudio/x-logo_500718ef.png'),
+    logo: withBase('assets/KGTstudio/x-logo_500718ef.png'),
     accent: 'blue',
   },
   {
@@ -62,7 +62,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     name: 'Discord',
     subtitle: 'Chat & Community',
     href: 'https://discord.com/users/1550119945474547754',
-    logo: withBase('assets/aistudio/discord-logo_5122861c.png'),
+    logo: withBase('assets/KGTstudio/discord-logo_5122861c.png'),
     accent: 'blue',
   },
   {
@@ -70,7 +70,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     name: 'Roblox',
     subtitle: 'Player Profile',
     href: 'https://www.roblox.com/users/10792987174/profile',
-    logo: withBase('assets/aistudio/roblox-logo_b9bf3f1a.png'),
+    logo: withBase('assets/KGTstudio/roblox-logo_b9bf3f1a.png'),
     accent: 'gold',
   },
   {
@@ -78,7 +78,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     name: 'YouTube',
     subtitle: 'Videos & Updates',
     href: 'https://youtube.com/@kgt_universal?si=UFBXh-uQahRtZdO_',
-    logo: withBase('assets/aistudio/youtube-logo_c31c2b58.png'),
+    logo: withBase('assets/KGTstudio/youtube-logo_c31c2b58.png'),
     accent: 'gold',
   },
   {
@@ -86,7 +86,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     name: 'Instagram',
     subtitle: 'Reels & Dev Posts',
     href: 'https://www.instagram.com/kgt_universal/',
-    logo: withBase('assets/aistudio/instagram-logo_ab0a77fd.png'),
+    logo: withBase('assets/KGTstudio/instagram-logo_ab0a77fd.png'),
     accent: 'gold',
   },
   {
@@ -94,7 +94,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     name: 'Facebook',
     subtitle: 'Community Page',
     href: 'https://www.facebook.com/profile.php?id=61595826980835',
-    logo: withBase('assets/aistudio/facebook-logo_aec2da39.png'),
+    logo: withBase('assets/KGTstudio/facebook-logo_aec2da39.png'),
     accent: 'blue',
   },
 ];
