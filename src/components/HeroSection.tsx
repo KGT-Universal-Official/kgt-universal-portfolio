@@ -33,7 +33,7 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-white/[0.08] pt-12 pb-0 sm:pt-16 lg:pt-20"
+      className="relative overflow-x-clip border-b border-white/[0.08] pt-10 pb-0 sm:pt-16 lg:pt-20"
     >
       {/* Subtle atmospheric glow */}
       <div
@@ -73,7 +73,7 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
             </Reveal>
 
             <Reveal delay={0.18} y={18}>
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
                 <button
                   type="button"
                   onClick={scrollToProjects}
@@ -90,6 +90,18 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
                   className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/[0.14] bg-[#11131D]/80 px-6 py-3 text-sm font-semibold text-white transition-all duration-150 hover:border-[#F5C451]/60 hover:bg-[#161926] hover:text-[#F5C451] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
                 >
                   <span>Play 100+ Free Games</span>
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+
+                <a
+                  href={PORTFOLIO_LINKS.paidGames}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Play paid games for free in your browser"
+                  aria-label="Play paid games for free in your browser"
+                  className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-[#F5C451]/35 bg-[#F5C451]/[0.06] px-6 py-3 text-sm font-semibold text-[#F4E3B0] transition-all duration-150 hover:border-[#F5C451]/70 hover:bg-[#F5C451]/[0.12] hover:text-[#F5C451] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C451]"
+                >
+                  <span>Paid Games in Browser</span>
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </div>
@@ -159,7 +171,7 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
                     })
                   }
                   aria-label="Inspect developer portrait fullscreen"
-                  className="absolute top-3.5 right-3.5 flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-[#090A0F]/75 text-white/90 backdrop-blur-md transition-colors hover:border-[#00A8FF]/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                  className="absolute top-3.5 right-3.5 flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 bg-[#090A0F]/75 text-white/90 backdrop-blur-md transition-colors hover:border-[#00A8FF]/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
                 >
                   <Maximize2 className="h-4 w-4" />
                 </button>

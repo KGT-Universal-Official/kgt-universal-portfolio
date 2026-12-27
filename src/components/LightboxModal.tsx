@@ -70,7 +70,7 @@ export function LightboxModal({ item, onClose }: LightboxModalProps) {
                 type="button"
                 onClick={onClose}
                 aria-label="Close image preview"
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-[#D2D8E6] transition-colors hover:bg-white/[0.1] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-[#D2D8E6] transition-colors hover:bg-white/[0.1] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
               >
                 <X className="h-5 w-5" />
               </button>

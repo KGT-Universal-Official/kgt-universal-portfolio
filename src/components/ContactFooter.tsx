@@ -38,18 +38,18 @@ export function ContactFooter() {
 
   return (
     <>
-      <section id="contact" className="scroll-mt-20 py-20 sm:py-24">
+      <section id="contact" className="scroll-mt-20 overflow-x-clip py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <Reveal y={20}>
-            <div className="relative overflow-hidden rounded-2xl border border-white/[0.1] bg-[#11131D]/90 p-7 sm:p-10 lg:p-12">
+            <div className="relative overflow-hidden rounded-2xl border border-white/[0.1] bg-[#11131D]/90 p-5 sm:p-10 lg:p-12">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-[#00A8FF]/[0.1] blur-[100px]"
               />
 
-              <div className="relative grid gap-10 lg:grid-cols-12 lg:items-center">
-                {/* Left Copy */}
-                <div className="lg:col-span-7">
+              {/* Top Contact & Direct Email Row */}
+              <div className="relative grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-10">
+                <div className="lg:col-span-6">
                   <p className="font-mono text-xs font-medium tracking-[0.12em] text-[#00A8FF]">
                     Get in Touch
                   </p>
@@ -60,12 +60,14 @@ export function ContactFooter() {
                     Have feedback on my games, an idea for collaboration, or
                     just want to say hello? Reach out directly.
                   </p>
+                </div>
 
-                  {/* Clickable Email Card */}
-                  <div className="mt-8 flex flex-col gap-3 rounded-xl border border-white/[0.1] bg-[#0B0D14]/90 p-4 sm:flex-row sm:items-center sm:justify-between">
+                {/* Clickable Email Card */}
+                <div className="lg:col-span-6">
+                  <div className="flex flex-col gap-3 rounded-xl border border-white/[0.1] bg-[#0B0D14]/90 p-4 sm:flex-row sm:items-center sm:justify-between">
                     <a
                       href={`mailto:${PORTFOLIO_LINKS.email}`}
-                      className="group flex min-w-0 items-center gap-3.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                      className="group flex min-h-[44px] min-w-0 items-center gap-3.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
                     >
                       <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-white/[0.08] p-2">
                         <ResilientImage
@@ -88,7 +90,7 @@ export function ContactFooter() {
                     <button
                       type="button"
                       onClick={handleCopyEmail}
-                      className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/15 bg-white/[0.06] px-4 py-2 text-sm font-medium text-white transition-colors hover:border-[#00A8FF]/50 hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                      className="inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/15 bg-white/[0.06] px-4 py-2 text-sm font-medium text-white transition-colors hover:border-[#00A8FF]/50 hover:bg-white/[0.12] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF] sm:w-auto"
                     >
                       {copied ? (
                         <>
@@ -104,20 +106,22 @@ export function ContactFooter() {
                     </button>
                   </div>
                 </div>
+              </div>
 
-                {/* Right Quick Links */}
-                <div className="flex flex-col gap-4 lg:col-span-5">
-                  <p className="font-mono text-xs font-medium tracking-[0.1em] text-[#8E96AD]">
-                    Official Platforms
-                  </p>
+              {/* Official Platforms — Responsive 3-Column Grid */}
+              <div className="relative mt-8 border-t border-white/[0.08] pt-7">
+                <p className="font-mono text-xs font-medium tracking-[0.1em] text-[#8E96AD]">
+                  Official Platforms
+                </p>
 
+                <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
                   <a
                     href={PORTFOLIO_LINKS.gamingHub}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-colors duration-150 hover:border-[#00A8FF]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                    className="group flex min-h-[92px] items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-all duration-150 hover:-translate-y-0.5 hover:border-[#00A8FF]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
                   >
-                    <div>
+                    <div className="min-w-0">
                       <p className="font-display text-base font-semibold text-white group-hover:text-[#00A8FF]">
                         KGT Games Portal
                       </p>
@@ -135,14 +139,34 @@ export function ContactFooter() {
                     href={PORTFOLIO_LINKS.googlePlay}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-colors duration-150 hover:border-[#F5C451]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C451]"
+                    className="group flex min-h-[92px] items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-all duration-150 hover:-translate-y-0.5 hover:border-[#F5C451]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C451]"
                   >
-                    <div>
+                    <div className="min-w-0">
                       <p className="font-display text-base font-semibold text-white group-hover:text-[#F5C451]">
                         Google Play Store
                       </p>
                       <p className="mt-1 text-sm text-[#9CA3B8]">
                         Download Doge Clicker 2 for Android
+                      </p>
+                    </div>
+                    <ArrowUpRight
+                      className="h-5 w-5 shrink-0 text-[#9CA3B8] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#F5C451]"
+                      aria-hidden="true"
+                    />
+                  </a>
+
+                  <a
+                    href={PORTFOLIO_LINKS.paidGames}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex min-h-[92px] items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-all duration-150 hover:-translate-y-0.5 hover:border-[#F5C451]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C451] md:col-span-2 lg:col-span-1"
+                  >
+                    <div className="min-w-0">
+                      <p className="font-display text-base font-semibold text-white group-hover:text-[#F5C451]">
+                        Paid games for free
+                      </p>
+                      <p className="mt-1 text-sm text-[#9CA3B8]">
+                        Play paid games free in your browser
                       </p>
                     </div>
                     <ArrowUpRight
@@ -231,7 +255,7 @@ export function ContactFooter() {
       </section>
 
       {/* Clean Editorial Footer */}
-      <footer className="border-t border-white/[0.08] bg-[#07080C] py-8">
+      <footer className="overflow-x-clip border-t border-white/[0.08] bg-[#07080C] py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <div className="flex items-center gap-3">
             <span className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-md border border-white/10 bg-[#050608]">

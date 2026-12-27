@@ -12,7 +12,7 @@ export default function App() {
   const [lightboxItem, setLightboxItem] = useState<LightboxItem | null>(null);
 
   return (
-    <div className="min-h-screen bg-[#090A0F] text-[#F4F6FB]">
+    <div className="min-h-screen overflow-x-clip bg-[#090A0F] text-[#F4F6FB]">
       {/* Skip-to-content accessibility link */}
       <a
         href="#main-content"

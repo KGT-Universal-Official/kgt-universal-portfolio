@@ -42,6 +42,7 @@ const withBase = (assetPath: string): string => {
 export const PORTFOLIO_ASSETS = {
   logo: withBase('assets/KGTstudio/KGT_Universal_be4dadc7.png'),
   portrait: withBase('assets/KGTstudio/d149c233-28e7-4ba8-a5e4-0911a6a123a9_56d4a750.png'),
+  paidGamesPoster: withBase('assets/KGTstudio/paid-games-poster.png'),
   hubDarkBanner: withBase('assets/KGTstudio/d4331b87-1e59-42f6-b040-776695b74e7f_70723f22.png'),
   hubIslandsBanner: withBase('assets/KGTstudio/Webimage_53da1491.png'),
   dogeBanner: withBase('assets/KGTstudio/doge-banner_b280bc52.png'),
@@ -100,6 +101,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
 ];
 
 export const PORTFOLIO_LINKS = {
+  paidGames: 'https://kgt-universal-official.github.io/KGT-BROWSER-GAMES/',
   gamingHub: 'https://kgt-universal-official.github.io/KGTGames/',
   googlePlay: 'https://play.google.com/store/apps/details?id=com.kgtuniversal.dogeclicker2',
   email: 'onlinenoob100@gmail.com',
@@ -126,6 +128,29 @@ export const ABOUT_HIGHLIGHTS = [
 ] as const;
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'paid-games-for-free',
+    kicker: 'Browser Gaming · PC & Console Titles',
+    title: 'Paid games for free',
+    description:
+      'Play a wide lineup of paid-style PC and console titles directly in your browser for free with zero installs, instant launches, and cross-device access.',
+    highlights: [
+      'Wide PC & Console-Style Lineup',
+      'Zero Installs & Instant Launches',
+      'Cross-Device Browser Access',
+    ],
+    ctaLabel: 'Play Paid Games Free',
+    ctaHref: PORTFOLIO_LINKS.paidGames,
+    accent: 'gold',
+    artworks: [
+      {
+        id: 'paid-games-poster',
+        label: 'Showcase Poster',
+        src: PORTFOLIO_ASSETS.paidGamesPoster,
+        alt: 'KGT PC Browser Games — Paid games for free poster featuring GTA 5 and FIFA 19',
+      },
+    ],
+  },
   {
     id: 'kgt-gaming-hub',
     kicker: 'Web Platform · 100+ Free Games',

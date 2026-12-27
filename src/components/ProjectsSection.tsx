@@ -28,20 +28,20 @@ function ProjectCard({
         <div className="grid items-stretch lg:grid-cols-12">
           {/* Media Preview Column */}
           <div
-            className={`relative flex flex-col justify-between border-b border-white/[0.08] bg-[#08090E] lg:col-span-7 lg:border-b-0 ${
+            className={`relative flex flex-col justify-center border-b border-white/[0.08] bg-[#08090E] lg:col-span-7 lg:border-b-0 ${
               index % 2 === 1 ? 'lg:order-2 lg:border-l' : 'lg:border-r'
             }`}
           >
-            <div className="group relative aspect-[16/9] w-full overflow-hidden lg:h-full lg:min-h-[340px]">
+            <div className="group relative aspect-video w-full overflow-hidden">
               <ResilientImage
                 src={activeArtwork.src}
                 alt={activeArtwork.alt}
                 fallbackTitle={project.title}
-                className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02]"
               />
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#08090E]/70 via-transparent to-transparent"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#08090E]/45 via-transparent to-transparent"
               />
 
               {/* Fullscreen Inspect Button */}
@@ -56,7 +56,7 @@ function ProjectCard({
                   })
                 }
                 aria-label={`Inspect ${project.title} artwork fullscreen`}
-                className="absolute top-3.5 right-3.5 flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-[#090A0F]/80 text-white/90 backdrop-blur-md transition-colors hover:border-[#00A8FF]/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                className="absolute top-3 right-3 flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 bg-[#090A0F]/80 text-white/90 backdrop-blur-md transition-colors hover:border-[#00A8FF]/60 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
               >
                 <Maximize2 className="h-4 w-4" />
               </button>
@@ -66,7 +66,7 @@ function ProjectCard({
                 <div
                   role="tablist"
                   aria-label={`${project.title} artwork views`}
-                  className="absolute bottom-3.5 left-3.5 inline-flex items-center gap-1 rounded-lg border border-white/15 bg-[#090A0F]/85 p-1 backdrop-blur-md"
+                  className="absolute bottom-3 left-3 inline-flex items-center gap-1 rounded-lg border border-white/15 bg-[#090A0F]/85 p-1 backdrop-blur-md"
                 >
                   {project.artworks.map((art, artIndex) => {
                     const active = artIndex === selectedArtworkIndex;
@@ -77,7 +77,7 @@ function ProjectCard({
                         role="tab"
                         aria-selected={active}
                         onClick={() => setSelectedArtworkIndex(artIndex)}
-                        className={`min-h-[32px] shrink-0 whitespace-nowrap rounded-md px-3 py-1 text-xs font-medium transition-colors ${
+                        className={`min-h-[40px] shrink-0 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-[34px] ${
                           active
                             ? 'bg-[#00A8FF] text-[#05070B]'
                             : 'text-[#C6CEE0] hover:text-white'
@@ -160,7 +160,7 @@ export function ProjectsSection({ onOpenLightbox }: ProjectsSectionProps) {
   return (
     <section
       id="projects"
-      className="scroll-mt-20 border-b border-white/[0.08] py-20 sm:py-24"
+      className="scroll-mt-20 overflow-x-clip border-b border-white/[0.08] py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal y={16}>

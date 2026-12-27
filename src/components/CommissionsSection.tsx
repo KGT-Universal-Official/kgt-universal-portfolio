@@ -72,7 +72,7 @@ export function CommissionsSection() {
     <>
       <section
         id="commissions"
-        className="scroll-mt-20 border-b border-white/[0.08] py-20 sm:py-24"
+        className="scroll-mt-20 overflow-x-clip border-b border-white/[0.08] py-16 sm:py-24"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <Reveal y={20}>
@@ -86,7 +86,7 @@ export function CommissionsSection() {
               <div className="relative flex flex-col justify-between gap-4 border-b border-white/[0.08] pb-8 lg:flex-row lg:items-end">
                 <div>
                   <p className="font-mono text-xs font-medium tracking-[0.12em] text-[#F5C451]">
-                    Limited-Time Offer — Valid Till 20th
+                    Limited-Time Offer — Valid Till 10th Jan 2027
                   </p>
                   <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
                     Custom Website Commissions
@@ -99,7 +99,7 @@ export function CommissionsSection() {
                 </div>
 
                 <p className="shrink-0 font-mono text-xs font-medium text-[#CBD3E3] sm:text-sm">
-                  Prices may increase after the 20th.
+                  Prices may increase after 10th Jan 2027.
                 </p>
               </div>
 

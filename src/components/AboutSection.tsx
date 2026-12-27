@@ -11,7 +11,7 @@ export function AboutSection({ onOpenLightbox }: AboutSectionProps) {
   return (
     <section
       id="about"
-      className="scroll-mt-20 border-b border-white/[0.08] py-20 sm:py-24"
+      className="scroll-mt-20 overflow-x-clip border-b border-white/[0.08] py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
