@@ -45,6 +45,7 @@ export const PORTFOLIO_ASSETS = {
   paidGamesPoster: withBase('assets/KGTstudio/paid-games-poster.png'),
   hubDarkBanner: withBase('assets/KGTstudio/d4331b87-1e59-42f6-b040-776695b74e7f_70723f22.png'),
   hubIslandsBanner: withBase('assets/KGTstudio/Webimage_53da1491.png'),
+  toolsHubBanner: withBase('assets/KGTstudio/kgt-studio-tools.png'),
   dogeBanner: withBase('assets/KGTstudio/doge-banner_b280bc52.png'),
   gmailLogo: withBase('assets/KGTstudio/gmail-logo_6633d632.png'),
 } as const;
@@ -102,6 +103,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
 
 export const PORTFOLIO_LINKS = {
   paidGames: 'https://kgt-universal-official.github.io/KGT-BROWSER-GAMES/',
+  toolsHub: 'https://kgt-universal-official.github.io/Tools-Hub/',
   gamingHub: 'https://kgt-universal-official.github.io/KGTGames/',
   googlePlay: 'https://play.google.com/store/apps/details?id=com.kgtuniversal.dogeclicker2',
   email: 'onlinenoob100@gmail.com',
@@ -148,6 +150,29 @@ export const PROJECTS: ProjectItem[] = [
         label: 'Showcase Poster',
         src: PORTFOLIO_ASSETS.paidGamesPoster,
         alt: 'KGT PC Browser Games — Paid games for free poster featuring GTA 5 and FIFA 19',
+      },
+    ],
+  },
+  {
+    id: 'kgt-studio-tools',
+    kicker: 'Web App · Free Online Tools',
+    title: 'KGT Studio Tools',
+    description:
+      'Everyday online tools in one fast, privacy-first place. Use 38+ free image, PDF, business, study, and utility tools directly in your browser with zero uploads and no account required.',
+    highlights: [
+      '38+ Free Image, PDF, Business & Study Tools',
+      '100% On-Device & Privacy-First Processing',
+      'Works Offline with No Sign-Up Required',
+    ],
+    ctaLabel: 'Open KGT Studio Tools',
+    ctaHref: PORTFOLIO_LINKS.toolsHub,
+    accent: 'blue',
+    artworks: [
+      {
+        id: 'kgt-studio-tools-banner',
+        label: 'Tools Banner',
+        src: PORTFOLIO_ASSETS.toolsHubBanner,
+        alt: 'KGT Studio Tools — Everyday online tools in one fast, privacy-first place',
       },
     ],
   },

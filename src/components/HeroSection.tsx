@@ -104,6 +104,18 @@ export function HeroSection({ onOpenLightbox }: HeroSectionProps) {
                   <span>Paid Games in Browser</span>
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </a>
+
+                <a
+                  href={PORTFOLIO_LINKS.toolsHub}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Use 38+ free everyday tools in your browser"
+                  aria-label="KGT Studio Tools — Use 38+ free everyday tools in your browser"
+                  className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-white/[0.14] bg-[#11131D]/80 px-6 py-3 text-sm font-semibold text-white transition-all duration-150 hover:border-[#00A8FF]/60 hover:bg-[#161926] hover:text-[#00A8FF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                >
+                  <span>KGT Studio Tools</span>
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
               </div>
             </Reveal>
 

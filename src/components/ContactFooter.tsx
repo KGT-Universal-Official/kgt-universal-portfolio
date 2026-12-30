@@ -114,7 +114,7 @@ export function ContactFooter() {
                   Official Platforms
                 </p>
 
-                <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+                <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
                   <a
                     href={PORTFOLIO_LINKS.gamingHub}
                     target="_blank"
@@ -159,7 +159,7 @@ export function ContactFooter() {
                     href={PORTFOLIO_LINKS.paidGames}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex min-h-[92px] items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-all duration-150 hover:-translate-y-0.5 hover:border-[#F5C451]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C451] md:col-span-2 lg:col-span-1"
+                    className="group flex min-h-[92px] items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-all duration-150 hover:-translate-y-0.5 hover:border-[#F5C451]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5C451]"
                   >
                     <div className="min-w-0">
                       <p className="font-display text-base font-semibold text-white group-hover:text-[#F5C451]">
@@ -171,6 +171,26 @@ export function ContactFooter() {
                     </div>
                     <ArrowUpRight
                       className="h-5 w-5 shrink-0 text-[#9CA3B8] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#F5C451]"
+                      aria-hidden="true"
+                    />
+                  </a>
+
+                  <a
+                    href={PORTFOLIO_LINKS.toolsHub}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex min-h-[92px] items-center justify-between gap-4 rounded-xl border border-white/[0.08] bg-[#0B0D14]/85 p-5 transition-all duration-150 hover:-translate-y-0.5 hover:border-[#00A8FF]/50 hover:bg-[#0F121D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00A8FF]"
+                  >
+                    <div className="min-w-0">
+                      <p className="font-display text-base font-semibold text-white group-hover:text-[#00A8FF]">
+                        KGT Studio Tools
+                      </p>
+                      <p className="mt-1 text-sm text-[#9CA3B8]">
+                        Use 38+ free everyday tools in your browser
+                      </p>
+                    </div>
+                    <ArrowUpRight
+                      className="h-5 w-5 shrink-0 text-[#9CA3B8] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#00A8FF]"
                       aria-hidden="true"
                     />
                   </a>
